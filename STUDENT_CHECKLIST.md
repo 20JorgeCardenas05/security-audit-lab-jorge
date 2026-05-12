@@ -12,10 +12,10 @@ Este checklist te guiará paso a paso a través del laboratorio. Completa cada t
 
 Comienza familiarizándote con el entorno:
 
-- [ ] Verifico que el servidor esté corriendo en `http://localhost:3000`
-- [ ] Visualizo la interfaz de login correctamente
-- [ ] He leído el `README.md` para entender el proyecto
-- [ ] Comprendo que hay vulnerabilidades intencionales para mi aprendizaje
+- [✓] Verifico que el servidor esté corriendo en `http://localhost:3000`
+- [✓] Visualizo la interfaz de login correctamente
+- [✓] He leído el `README.md` para entender el proyecto
+- [✓] Comprendo que hay vulnerabilidades intencionales para mi aprendizaje
 
 ## FASE 2: Reconocimiento de Vulnerabilidades
 
@@ -23,10 +23,10 @@ Ahora comienza a investigar. Busca activamente estas vulnerabilidades:
 
 ### Frontend (JavaScript/HTML/CSS)
 
-- [ ] Identifico que hay `innerHTML` usado sin sanitizar
-- [ ] Encuentro que los parámetros se pasan en la URL sin encripción
-- [ ] Noto que la contraseña se envía en texto plano
-- [ ] Veo exposición de endpoints administrativos
+- [✓] Identifico que hay `innerHTML` usado sin sanitizar
+- [✓] Encuentro que los parámetros se pasan en la URL sin encripción
+- [✓] Noto que la contraseña se envía en texto plano
+- [✓] Veo exposición de endpoints administrativos
 - [ ] Descubro que puedo acceder a las contraseñas de todos los usuarios
 
 ### Backend (Node.js/Express)

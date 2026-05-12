@@ -1,0 +1,22 @@
+[
+  {
+    "username": "admin",
+    "passwordHash": "$2b$12$VDxgMlRc9.nlsQfzDgAgSuGLw91w0p7bQgg78WLMNrT.IKBA.6Ht6",
+    "role": "admin"
+  },
+  {
+    "username": "user",
+    "passwordHash": "$2b$12$Vwbc8d3t7CJiuq4beEwGv.n5I2e9swK0F/RMlIAHpELtJZ/4ZP1BK",
+    "role": "user"
+  },
+  {
+    "username": "newone",
+    "passwordHash": "$2b$12$WxErTYimQnEkAoxadZdjRu9jBnjws.blO9h46cebJR4kuX7jO/pZe",
+    "role": "user"
+  },
+  {
+    "username": "validuser",
+    "passwordHash": "$2b$12$DF6kt7k2WTOaGCq7YVntdu0uv27oSDiLwANLZFLX8yf2nD1GUWYli",
+    "role": "user"
+  }
+]
